@@ -10,6 +10,7 @@ Current Progress: `Current Features: 90% <> Final Product: 40%`
 | findreport | `/findreport <report id>` | `dcsu.findreport` |
 | freezeall | `/freezeall` | `dcsu.freezeall` |
 | freeze | `/freeze <player> <reason>` | `dcsu.freeze` |
+| _mute_ | Unknown | | Unknown |
 | mutechat | `/mutechat` | `dcsu.mutechat.use` | 
 | openinv | `/openinv <player>` | `dcsu.openinv` |
 | report | `/report <player> <reason>` | `dcsu.report & dcsu.report.notify` |
