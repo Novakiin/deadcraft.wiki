@@ -1,16 +1,16 @@
 This is the section for DeadCraft Utilities. It will have all of the current updates listed as they are completed.
 
-Current Progress: `Current Features: 90% <> Final Product: 40%`
+Current Progress: `Current Features: 93% <> Final Product: 42%`
 
 | Command | Usage | Permission |
 | ------- | ----- | ---------- |
-| ban | `/ban <player>` | `dcsu.ban` |
+| ban | `/ban <player>` | `dcsu.punish.ban` |
 | clearchat | `/clearchat` | `dcsu.clearchat.use` |
 | discord | `/discord` | `dcsu.links.discord` |
 | findreport | `/findreport <report id>` | `dcsu.findreport` |
 | freezeall | `/freezeall` | `dcsu.freezeall` |
 | freeze | `/freeze <player> <reason>` | `dcsu.freeze` |
-| _mute_ | Unknown | `dcsu.mute`|
+| mute | `/mute <player> | `dcsu.punish.mute`|
 | mutechat | `/mutechat` | `dcsu.mutechat.use` | 
 | openinv | `/openinv <player>` | `dcsu.openinv` |
 | report | `/report <player> <reason>` | `dcsu.report & dcsu.report.notify` |
