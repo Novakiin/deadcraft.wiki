@@ -1,3 +1,7 @@
+This is the section for DeadCraft Utilities. It will have all of the current updates listed as they are completed.
+
+Current Progress: `Current Features: 90% <> Final Product: 40%`
+
 | Command | Usage | Permission |
 | ------- | ----- | ---------- |
 | ban | `/ban <player>` | `dcsu.ban` |
