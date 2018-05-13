@@ -3,9 +3,9 @@ This is the section for DeadCraft Utilities. It will have all of the current upd
 Current Progress:
 - [x] Basic Punishments
 - [x] Links
-- [] Permissions
-- [] Bungee Staffchat
-- [] **Completion**
+- [ ] Permissions
+- [ ] Bungee Staffchat
+- [ ] **Completion**
 
 | Command | Usage | Permission |
 | ------- | ----- | ---------- |
