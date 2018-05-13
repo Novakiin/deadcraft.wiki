@@ -5,7 +5,7 @@
 | discord | `/discord` | `dcsu.links.discord` |
 | findreport | `/findreport <report id>` | `dcsu.findreport` |
 | freezeall | `/freezeall` | `dcsu.freezeall` |
-| freeze | `/freeze <player> <reason>` | `dcsu.freeze'
+| freeze | `/freeze <player> <reason>` | `dcsu.freeze` |
 | mutechat | `/mutechat` | `dcsu.mutechat.use` | 
 | openinv | `/openinv <player>` | `dcsu.openinv` |
 | report | `/report <player> <reason>` | `dcsu.report & dcsu.report.notify` |
