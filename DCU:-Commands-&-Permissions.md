@@ -1,6 +1,11 @@
 This is the section for DeadCraft Utilities. It will have all of the current updates listed as they are completed.
 
-Current Progress: `Current Features: 93% <> Final Product: 42%`
+Current Progress:
+[x] Basic Punishments
+[x] Links
+[] Permissions
+[] Bungee Staffchat
+[] **Completion**
 
 | Command | Usage | Permission |
 | ------- | ----- | ---------- |
