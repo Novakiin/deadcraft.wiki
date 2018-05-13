@@ -15,7 +15,7 @@
 | unmutechat | `/unmutechat` | dcsu.unmutechat |
 
 Reports:
-Reports are tracked based on IDs (ex. The very first report would be ID 1 and the 50th report would be ID 50 and so on)
+ - Reports are tracked based on IDs (ex. The very first report would be ID 1 and the 50th report would be ID 50 and so on)
 Staff are alerted when a player is reported with the reporter, the player being reported, the reason, and the ID
 Reports are run on a timer (Not configurable as of yet) that lasts 1 minute. This means players can make 1 report per minute
 Reports are time stamped so staff know when the report was made
