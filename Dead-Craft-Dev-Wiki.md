@@ -1,1 +1,0 @@
-Welcome to the wiki! This is a guide on how to use the deadcraft plugins. Please make sure you don't lose this file.
