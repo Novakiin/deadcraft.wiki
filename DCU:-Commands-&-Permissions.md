@@ -15,7 +15,7 @@ Current Progress:
 | findreport | `/findreport <report id>` | `dcsu.findreport` |
 | freezeall | `/freezeall` | `dcsu.freezeall` |
 | freeze | `/freeze <player> <reason>` | `dcsu.freeze` |
-| mute | `/mute <player> | `dcsu.punish.mute`|
+| mute | `/mute <player>` | `dcsu.punish.mute`|
 | mutechat | `/mutechat` | `dcsu.mutechat.use` | 
 | openinv | `/openinv <player>` | `dcsu.openinv` |
 | report | `/report <player> <reason>` | `dcsu.report & dcsu.report.notify` |
