@@ -10,7 +10,7 @@ Current Progress:
 | Command | Usage | Permission |
 | ------- | ----- | ---------- |
 | ban | `/ban <player>` | `dcsu.punish.ban` |
-| _chatcolor_ | `/chatcolor` | `dcsu.chatcolor.gui & dcsu.chatcolor.<color>` |
+| chatcolor | `/chatcolor` | `dcsu.chatcolor.gui & dcsu.chatcolor.<color>` |
 | clearchat | `/clearchat` | `dcsu.clearchat.use` |
 | discord | `/discord` | `dcsu.links.discord` |
 | findreport | `/findreport <report id>` | `dcsu.findreport` |
@@ -60,3 +60,7 @@ Openinv:
 - Please don’t try it on yourself
 - Player’s inventories can be modified (Will be permission-based in the future)
 - **Bypass Permission: dcsu.openinv.ignore**
+
+ChatColor:
+- Permission based colors
+- Red, Orange, Yellow, Green, Blue, Purple, Darkred, Pink, Lime, Darkblue, Cyan, Aqua, Lightgray, White, Rainbow
