@@ -10,7 +10,7 @@ Current Progress:
 | Command | Usage | Permission |
 | ------- | ----- | ---------- |
 | ban | `/ban <player>` | `dcsu.punish.ban` |
-| _chatcolor_ | `/chatcolor` | `dcsu.chatcolor.gui & dcsu.chatcolor.<color> |
+| _chatcolor_ | `/chatcolor` | `dcsu.chatcolor.gui & dcsu.chatcolor.<color>` |
 | clearchat | `/clearchat` | `dcsu.clearchat.use` |
 | discord | `/discord` | `dcsu.links.discord` |
 | findreport | `/findreport <report id>` | `dcsu.findreport` |
