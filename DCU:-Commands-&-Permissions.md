@@ -1,5 +1,7 @@
 This is the section for DeadCraft Utilities. It will have all of the current updates listed as they are completed.
 
+Note: The configuration file for the plugin contains unused values (ban messages). This will be fixed in a later update.
+
 Current Progress:
 - [x] Basic Punishments
 - [x] Links
