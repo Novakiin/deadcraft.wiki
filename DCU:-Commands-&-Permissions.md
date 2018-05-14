@@ -18,11 +18,12 @@ Current Progress:
 | freeze | `/freeze <player> <reason>` | `dcsu.freeze` |
 | mute | `/mute <player>` | `dcsu.punish.mute`|
 | mutechat | `/mutechat` | `dcsu.mutechat.use` | 
-| openinv | `/openinv <player>` | `dcsu.openinv` |
 | report | `/report <player> <reason>` | `dcsu.report & dcsu.report.notify` |
 | staffchat | `/staffchat <message>` | `dcsu.staffchat.use & dcsu.staffchat.receive`|
+| unban | `/unban <player>` | `dcsu.punish.unban` |
 | unfreezeall | `/unfreezeall` | `dcsu.unfreezeall` |
 | unfreeze | `/unfreeze <player>` | `dcsu.unfreeze` |
+| unmute | `/unmute <player>` | `dcsu.punish.unmute` |
 | unmutechat | `/unmutechat` | `dcsu.unmutechat` |
 
 **Bolded** = Unfinished, _Italics_ = Current Priority
@@ -55,11 +56,6 @@ Mute/Unmute Chat:
 - Bypass Permission: dcsu.mutechat.ignore
 - All players are muted (not configurable)
 - Both mute/unmute show a message to let players know that chat has been muted or unmuted
-
-Openinv:
-- Please don’t try it on yourself
-- Player’s inventories can be modified (Will be permission-based in the future)
-- **Bypass Permission: dcsu.openinv.ignore**
 
 ChatColor:
 - Permission based colors
